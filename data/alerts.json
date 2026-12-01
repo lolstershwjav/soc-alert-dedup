@@ -1,0 +1,164 @@
+[
+  {
+    "id": "A000",
+    "host": "endpoint-a",
+    "message": "endpoint protection service stopped unexpectedly event 0",
+    "severity": "high"
+  },
+  {
+    "id": "A001",
+    "host": "endpoint-a",
+    "message": "endpoint protection service stopped unexpectedly event 1",
+    "severity": "high"
+  },
+  {
+    "id": "A002",
+    "host": "endpoint-a",
+    "message": "endpoint protection service stopped unexpectedly event 2",
+    "severity": "high"
+  },
+  {
+    "id": "A003",
+    "host": "endpoint-a",
+    "message": "unapproved removable storage device connected event 0",
+    "severity": "medium"
+  },
+  {
+    "id": "A004",
+    "host": "endpoint-a",
+    "message": "unapproved removable storage device connected event 1",
+    "severity": "medium"
+  },
+  {
+    "id": "A005",
+    "host": "endpoint-a",
+    "message": "unapproved removable storage device connected event 2",
+    "severity": "medium"
+  },
+  {
+    "id": "A006",
+    "host": "endpoint-a",
+    "message": "scheduled security scan completed successfully event 0",
+    "severity": "low"
+  },
+  {
+    "id": "A007",
+    "host": "endpoint-a",
+    "message": "scheduled security scan completed successfully event 1",
+    "severity": "low"
+  },
+  {
+    "id": "A008",
+    "host": "endpoint-a",
+    "message": "scheduled security scan completed successfully event 2",
+    "severity": "low"
+  },
+  {
+    "id": "A009",
+    "host": "endpoint-b",
+    "message": "endpoint protection service stopped unexpectedly event 0",
+    "severity": "high"
+  },
+  {
+    "id": "A010",
+    "host": "endpoint-b",
+    "message": "endpoint protection service stopped unexpectedly event 1",
+    "severity": "high"
+  },
+  {
+    "id": "A011",
+    "host": "endpoint-b",
+    "message": "endpoint protection service stopped unexpectedly event 2",
+    "severity": "high"
+  },
+  {
+    "id": "A012",
+    "host": "endpoint-b",
+    "message": "unapproved removable storage device connected event 0",
+    "severity": "medium"
+  },
+  {
+    "id": "A013",
+    "host": "endpoint-b",
+    "message": "unapproved removable storage device connected event 1",
+    "severity": "medium"
+  },
+  {
+    "id": "A014",
+    "host": "endpoint-b",
+    "message": "unapproved removable storage device connected event 2",
+    "severity": "medium"
+  },
+  {
+    "id": "A015",
+    "host": "endpoint-b",
+    "message": "scheduled security scan completed successfully event 0",
+    "severity": "low"
+  },
+  {
+    "id": "A016",
+    "host": "endpoint-b",
+    "message": "scheduled security scan completed successfully event 1",
+    "severity": "low"
+  },
+  {
+    "id": "A017",
+    "host": "endpoint-b",
+    "message": "scheduled security scan completed successfully event 2",
+    "severity": "low"
+  },
+  {
+    "id": "A018",
+    "host": "endpoint-c",
+    "message": "endpoint protection service stopped unexpectedly event 0",
+    "severity": "high"
+  },
+  {
+    "id": "A019",
+    "host": "endpoint-c",
+    "message": "endpoint protection service stopped unexpectedly event 1",
+    "severity": "high"
+  },
+  {
+    "id": "A020",
+    "host": "endpoint-c",
+    "message": "endpoint protection service stopped unexpectedly event 2",
+    "severity": "high"
+  },
+  {
+    "id": "A021",
+    "host": "endpoint-c",
+    "message": "unapproved removable storage device connected event 0",
+    "severity": "medium"
+  },
+  {
+    "id": "A022",
+    "host": "endpoint-c",
+    "message": "unapproved removable storage device connected event 1",
+    "severity": "medium"
+  },
+  {
+    "id": "A023",
+    "host": "endpoint-c",
+    "message": "unapproved removable storage device connected event 2",
+    "severity": "medium"
+  },
+  {
+    "id": "A024",
+    "host": "endpoint-c",
+    "message": "scheduled security scan completed successfully event 0",
+    "severity": "low"
+  },
+  {
+    "id": "A025",
+    "host": "endpoint-c",
+    "message": "scheduled security scan completed successfully event 1",
+    "severity": "low"
+  },
+  {
+    "id": "A026",
+    "host": "endpoint-c",
+    "message": "scheduled security scan completed successfully event 2",
+    "severity": "low"
+  }
+]
